@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: "If you use uglyfeed-cdn in research, benchmarks, or production documentation, please cite it as below."
+title: "uglyfeed-cdn"
+abstract: "🌍 UglyFeed RSS feeds"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/uglyfeed-cdn"
+url: "https://github.com/fabriziosalmi/uglyfeed-cdn"
+license: "AGPL-3.0"
+version: "1.0.0"
+date-released: "2025-09-04"
+keywords:
+  - "daily"
+  - "feeds"
+  - "news"
+  - "newsfeed"
+  - "rss"
+  - "rss-feed"
+  - "rss-generator"
+  - "updates"
+  - "xml"
+  - "uglyfeed"
+  - "python"
+  - "open-source"
