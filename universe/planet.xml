@@ -1,4 +1,12 @@
-<rss version="2.0"><channel><title>Planet of the Day</title><link>http://example.com/planet</link><description>RSS feed of the planet of the day.</description><item><title>Open Exoplanet Catalogue</title><description>The Open Exoplanet Catalogue is a catalogue of all discovered extra-solar planets. It is a new kind of astronomical database decentralized and completely open.
-It is considered one of the four exoplanet catalogues most widely used, together with the Extrasolar Planets Encyclopaedia, the NASA Exoplanet Archive, and the Exoplanet Data Explorer.
-In 2012, Hanno Rein presented a new kind of astronomical database based on small text files and a distributed version control system.
-In 2016, Ryan Varley presented ExoData, Python interface and exploratory analysis tool for the Open Exoplanet Catalogue.</description><link>https://en.wikipedia.org/wiki/Open_Exoplanet_Catalogue</link><pubDate>Tue, 15 Dec 2026 05:03:19 GMT</pubDate></item></channel></rss>
+<rss version="2.0"><channel><title>Planet of the Day</title><link>http://example.com/planet</link><description>RSS feed of the planet of the day.</description><item><title>HD 209458 b</title><description>HD 209458 b is an exoplanet, specifically a hot Jupiter, that orbits the solar analog HD 209458 in the constellation Pegasus, some 157 light-years (48 parsecs) from the Solar System. It is sometimes informally called Osiris. The radius of the planet's orbit is 0.047 AU (7.0 million km; 4.4 million mi), or one-eighth the radius of Mercury's orbit (0.39 AU (36 million mi; 58 million km)). This small orbital distance results in a year that is 3.5 Earth-days long and an estimated surface temperature of about 1,000 °C (1,800 °F; 1,300 K). Its mass is 220 times that of Earth (0.69 Jupiter masses) and its volume is some 2.5 times greater than that of Jupiter. The high mass and volume of HD 209458 b indicate that it is a gas giant.
+HD 209458 b represents a number of milestones in exoplanetary research. It was the first of many categories:
+
+a transiting extrasolar planet
+The first planet detected through more than one method
+an extrasolar planet known to have an atmosphere
+an extrasolar planet observed to have an evaporating hydrogen atmosphere
+an extrasolar planet found to have an atmosphere containing the elements oxygen and carbon
+one of the first two extrasolar planets to be observed spectroscopically in emission
+the first extrasolar gas giant to have its superstorm measured
+the first planet to have its orbital speed measured, determining its mass directly.
+Based on the application of newer theoretical models, as of April 2007, it is thought to be the first extrasolar planet found to have water vapor in its atmosphere.</description><link>https://en.wikipedia.org/wiki/HD_209458_b</link><pubDate>Wed, 16 Dec 2026 05:02:07 GMT</pubDate></item></channel></rss>
